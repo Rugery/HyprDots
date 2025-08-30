@@ -1,0 +1,24 @@
+{
+    "label": "shutdown",
+    "action": "systemctl poweroff",
+    "text": "Apagar",
+    "keybind": "s"
+}
+{
+    "label": "reboot",
+    "action": "systemctl reboot",
+    "text": "Reiniciar",
+    "keybind": "r"
+}
+{
+    "label": "hibernate",
+    "action": "systemctl suspend && hyprlock",
+    "text": "Suspender",
+    "keybind": "u"
+}
+{
+    "label": "logout",
+    "action": "systemctl dispatch exit",
+    "text": "Cerrar Sesión",
+    "keybind": "l"
+}

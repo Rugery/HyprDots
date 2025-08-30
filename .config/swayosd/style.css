@@ -1,0 +1,11 @@
+@import '../../.cache/wal/colors-waybar.css';
+
+window#osd {
+  border-radius: 999px;
+  border: none;
+  background: @background;
+
+  #container {
+    margin: 16px;
+  }
+}

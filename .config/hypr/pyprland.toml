@@ -1,0 +1,28 @@
+[pyprland]
+plugins = [
+    "scratchpads",
+]
+
+[scratchpads.nmtui]
+animation = "fromTop"
+command = "kitty nmtui"
+class = "kitty"
+lazy = true
+size ="55% 55%"
+unfocus = "hide"
+
+[scratchpads.waypaper]
+animation = "fromRight"
+command = "waypaper"
+class = "waypaper"
+lazy = true
+size ="80% 80%"
+unfocus = "hide"
+
+[scratchpads.music]
+animation = "fromLeft"
+command = "youtube-music"
+class = "com.github.th_ch.youtube_music"
+lazy = true
+size ="55% 85%"
+unfocus = "hide"

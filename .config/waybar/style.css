@@ -1,0 +1,77 @@
+@import "../../.cache/wal/colors-waybar.css";
+
+*{
+    font-family: "JetBrainsMono Nerd Font";
+    font-weight: bold;
+    
+}
+window#waybar{
+    background: transparent;
+    transition-duration: 0.5s;
+}
+
+
+#clock,
+#network,
+#battery,
+#notification,
+#pulseaudio#microphone,
+#pulseaudio {
+    padding-left: 6px;
+    padding-right: 6px;
+}
+
+#window{ 
+    color: @cursor;
+}
+#workspaces {
+    color: @cursor;
+}
+#workspaces button.active {
+    color:@color9;
+    animation: gradient_f 20s ease-in infinite;
+    transition: all 0.5s cubic-bezier(0.55, -0.68, 0.48, 1682);
+}
+
+#clock {
+    color: @cursor;
+}
+
+#battery{
+    padding: 0px 5px;
+    transition: all .3s ease;
+    color:@cursor;
+
+
+}
+#battery.charging {
+    color: #26A65B;
+}
+
+#battery.warning:not(.charging) {
+    color: #ffbe61;
+}
+
+#battery.critical:not(.charging) {
+    color: #f53c3c;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+#group-expand{
+    padding: 0px 5px;
+    transition: all .3s ease; 
+}
+#custom-expand{
+    padding: 0px 5px;
+    color: @cursor;
+    text-shadow: 0px 0px 2px rgba(0, 0, 0, .7);
+    transition: all .3s ease; 
+}
+#custom-expand:hover{
+    color:@foreground;
+    text-shadow: 0px 0px 2px rgba(255, 255, 255, .5);
+}
